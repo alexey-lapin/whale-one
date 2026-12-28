@@ -15,5 +15,5 @@ rsqlParser = { module = "cz.jirutka.rsql:rsql-parser", version = "2.1.0" }
 [plugins]
 graalvm-native = { id = "org.graalvm.buildtools.native", version = "0.11.4" }
 node = { id = "com.github.node-gradle.node", version = "7.1.0" }
-release = { id = "pl.allegro.tech.build.axion-release", version = "1.21.1" }
+release = { id = "pl.allegro.tech.build.axion-release", version = "1.21.5" }
 spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }
